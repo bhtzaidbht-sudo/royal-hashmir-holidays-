@@ -1,4 +1,4 @@
-# Royal Kashmir Vibes 
+# Royal Kashmir Holidays 
 
 Professional one-page Kashmir taxi & tour website.
 
